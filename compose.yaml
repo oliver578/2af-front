@@ -1,0 +1,6 @@
+services:
+  emplois-2af-front:
+    image: emplois-2af-front
+    container_name: emplois-2af-front
+    ports:
+      - "3000:3000"

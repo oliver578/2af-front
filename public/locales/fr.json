@@ -1,0 +1,356 @@
+{
+  "welcome": "Bienvenue sur notre portail d'emploi !",
+  "saveJobs": "Sauvegarder les emplois",
+  "languages": "Langue",
+  "french": "Français",
+  "mainOffice": "Bureau principal",
+  "office1": "Bureau-01",
+  "office2": "Bureau-02",
+  "mainOfficeMobile": "Bureau principal (Mobile)",
+  "office1Mobile": "Bureau-01 (Mobile)",
+  "office2Mobile": "Bureau-02 (Mobile)",
+  "quebec": "Québec, Canada",
+  "montreal": "Montréal, Canada",
+  "dakar": "Dakar, Sénégal",
+  "address1": "1250 Boulevard Laurier, Bureau 300, Québec, QC G1V 2L2",
+  "address2": "600 Rue Sherbrooke Ouest, Bureau 200, Montréal, QC H3A 1G1",
+  "address3": "15 Avenue Aéroport, Immeuble Diomaye Faye, Nord Foire, Dakar",
+  "needHelp": "Besoin d'aide? Contactez-nous",
+  "uiux": "UI/UX",
+  "technology": "Technologie",
+  "dreamsAndFight": "Soyez Confiants dans vos Rêves & Luttez pour les Réaliser.",
+  "uiuxResources": "Il existe de nombreuses ressources dans le domaine du design UI/UX.",
+  "currentTechnology": "Technologie actuelle pour améliorer & développer vos idées.",
+  "recentArticles": "Articles",
+  "recent": "Récent",
+  "chooseYourDreamJob": "Choisissez le métier tendance de vos rêves & construisez un avenir radieux.",
+  "noArticlesAvailable": "Pas d'articles disponible.",
+  "apply": "Postuler",
+
+  "helpDescription": "Nous sommes là pour vous aider. N'hésitez pas à nous contacter pour toute question ou assistance.",
+  "note": "Remarque :",
+  "serviceAvailable": "Nos services sont disponibles du lundi au vendredi, de 9h à 17h.",
+
+  
+  "header": {
+    "home": "Accueil",
+    "jobs": "Emplois",
+    "contact": "Contact",
+    "login": "Se connecter",
+    "register": "Inscription",
+    "myAccount": "Mon compte",
+    "myProfile": " Mon Profil",
+    "cV": " Voir CV",
+    "offers": " Offres",
+    "logOut": " Se déconnecter"
+  },
+
+  "languageSwitcher": {
+    "languages": "Langue",
+    "french": "Français",
+    "english": "Anglais"
+  },
+
+
+  "banner2": {
+    "title": "Choisissez votre niveau optimal pour la carrière de vos rêves.",
+    "description": "<span>2400</span> personnes recherchent quotidiennement sur cette plateforme, <span>100</span> utilisateurs ont ajouté des offres d'emploi !",
+    "jobPlaceholder": "Titre, emplois...",
+    "locationPlaceholder": "Ville, province...",
+    "search": "Rechercher",
+    "suggestedTags": "Tags suggérés :",
+    "loadingTags": "Chargement des tags...",
+    "noLocations": "Aucune localité disponible",
+    "registeredUsers": "Utilisateurs inscrits !",
+    "jobOffersListed": "Offres d'emploi répertoriées !"
+  },
+  
+  "counter2": {
+    "currentJobs": "Offres d'Emploi Actuelles",
+    "companies": "Entreprises",
+    "candidates": "Candidats",
+    "newJobs": "Nouvelles Offres d'Emploi"
+  },
+
+  "home2Category": {
+    "title": "Offres d'Emploi Tendances",
+    "description": "l'emploi tendance de vos rêves & et assurez un avenir brillant.",
+    "moreOffers": "Plus d'offres "
+  },
+
+  "sectorBox": {
+    "Offers": "Offres "
+  },
+
+  "layout": {
+    "title": "Emplois 2AF"
+  },
+
+  "home2LatestJob": {
+    "title": "Dernières OFFRES D'emploi",
+    "description": "Choisissez le job tendance de vos rêves & assurez-vous un avenir radieux.",
+    "moreOffers": "Plus d'offres",
+    "applyNow": "Postuler maintenant",
+    "urgent": "Urgent",
+    "salary": "Salaire: ",
+    "deadline": "Date limite: "
+  },
+  
+  "home2WorkProcess": {
+    "title": "Processus de Recrutement",
+    "description": "Choisissez votre emploi de rêve & donnez un avenir brillant à votre carrière.",
+    "step1Title": "Créer un compte",
+    "step1Description": "Créez votre compte en toute confiance & sécurité.",
+    "step2Title": "Créer un CV",
+    "step2Description": "Créez votre CV avec professionnalisme & assurez-vous de mettre en valeur vos compétences.",
+    "step3Title": "Rechercher des offres d'emploi",
+    "step3Description": "Trouvez les meilleures opportunités adaptées à vos compétences.",
+    "step4Title": "Postuler aux offres",
+    "step4Description": "Postulez aux offres qui vous correspondent en toute confiance."
+  },
+
+  "home2Feature": {
+    "title": "Vous cherchez un emploi de rêve ?",
+    "description": "Plus de 2400 candidats sont disponibles pour rejoindre votre entreprise.",
+    "searchNow": "Rechercher maintenant"
+  },
+  
+"footer": {
+    "about": "A Propos",
+    "contact": "Contact",
+    "termsOfUse": "Conditions d'utilisation",
+    "privacyPolicy": "Politique de confidentialité",
+    "candidateList": "Liste des Candidats",
+    "forCandidates": "Pour les Candidats",
+    "candidateRegistration": "Inscription Candidat",
+    "browseCategories": "Parcourir les Categories",
+    "browseJobs": "Parcourir les emplois",
+    "candidateDashboard": "Tableau de Bord Candidats",
+    "forEmployers": "Pour les Employeurs",
+    "employerRegistration": "Inscription Employeur",
+    "browseCandidates": "Parcourir les Candidats",
+    "employerDashboard": "Tableau de Bord Employeurs",
+    "download": "Téléchargez",
+    "phone": "Télephone:",
+    "designBy": "Design By",
+    "followUs": "Suivez-nous:"
+  },
+  
+  "contactPage": {
+    "home": "Accueil",
+    "contact": "Contact",
+    "yourName": "Votre Nom*",
+    "email": "Email*",
+    "phone": "Télephone*",
+    "companyName": "Nom de l'entreprise (Optionnel)",
+    "message": "Message"
+  },
+  
+  "jobListing1": {
+    "pageName": "Mes Offres",
+    "pageTitle": "Emplois",
+    "search": "Recherche",
+    "searchPlaceholder": "Titre, mots-clés, Profession, Localité...",
+    "location": "Localité",
+    "jobSectors": "Secteurs d'emplois",
+    "availability": "Disponibilité",
+    "salary": "Salaire",
+    "resetFilters": "Réinitialiser les filtres",
+    "loadingJobs": "Chargement des emplois...",
+    "jobListCount": "Liste de 7 emplois sur {{totalItems}} - Page {{currentPage}} sur {{totalPages, number}}",
+    "searchResultsFor": "Résultats pour: ",
+    "salaryLabel": "Salaire: ",
+    "limitDateLabel": "Date limite:",
+    "locationLabel": "Lieu: ",
+    "applyNow": "Postulez maintenant",
+    "alreadyApplied": "Vous avez déjà postulé"
+  },
+
+  "companyDashboardMenu": {
+    "accueil": "Accueil",
+    "monProfil": "Mon Profil",
+    "listeEmplois": "Mes Offres",
+    "parametres": "Paramètres",
+    "deconnexion": "Déconnexion"
+  },
+
+  "dashbordContent": {
+    "bonjour": "Bonjour,",
+    "editerProfil": "Editer votre profil",
+    "candidatures": "Candidatures",
+    "offresActives": "Offres actives",
+    "offresEnAttente": "Offres en attente",
+    "offresCloturees": "Offres clôturées",
+    "listeCandidatures": "Liste des candidatures",
+    "candidateLe": "Candidaté le:",
+    "experience": "Expérience:",
+    "salaire": "Salaire:",
+    "selectionner": "Sélectionner",
+    "rejeter": "Rejeter",
+    "aucuneCandidature": "Aucune candidature liée à vos offres."
+  },
+
+  "companyProfiles": {
+    "profil": "Profil",
+    "informationsEntreprise": "Informations de l'entreprise :",
+    "localisation": "Localisation*",
+    "selectionnerLocalisation": "Sélectionnez une localisation",
+    "lienSiteWeb": "Lien du site web",
+    "facebook": "Facebook",
+    "twitter": "Twitter",
+    "linkedin": "LinkedIn*",
+    "pinterest": "Pinterest",
+    "logoEntreprise": "Logo de l'entreprise :",
+    "importerLogo": "Importer une image du logo",
+    "poidsMaxLogo": "Poids maximal du fichier : 2 Mo",
+    "photoCouverture": "Photo de couverture de l'entreprise :",
+    "importerCouverture": "Importer une image de couverture",
+    "poidsMaxCouverture": "Poids maximal du fichier : 5 Mo",
+    "mettreAJour": "Mettre à jour"
+  },
+
+  "companyJobList": {
+    "listeOffres": "Mes Offres:",
+    "creerOffre": "Créer une offre",
+    "poste": "Poste",
+    "candidatures": "Candidatures",
+    "correspondances": "Correspondances",
+    "selectionne": "Sélectionné",
+    "consulte": "Consulté",
+    "nonConsulte": "Non consulté",
+    "action": "Action",
+    "dateLimite": "Date limite:",
+    "publie": "Publié",
+    "aucuneOffre": "Aucune offre d'emploi disponible.",
+    "resultatsAffichage": "résultats affichés sur",
+    "offresEmploi": "offres d'emploi",
+    "aucunResultat": "Aucun résultat"
+  },
+
+  "companySettingArea": {
+    "parametreProfil": "Paramètre du profil",
+    "modifierMotDePasse": "Modifier votre mot de passe",
+    "nouveauMotDePasse": "Nouveau mot de passe*",
+    "motDePasse": "Mot de passe",
+    "confirmerMotDePasse": "Confirmer le mot de passe*",
+    "modifier": "Modifier",
+    "confidentialiteSecurite": "Confidentialité & Sécurité",
+    "alertesEmploi": "Alertes emploi",
+    "visibiliteCV": "Visibilité du CV",
+    "desactiverCompte": "Désactiver le compte",
+    "desactiverCompteDescription": "Si vous vous reconnectez, vous pourrez voir toutes les offres d'emploi correspondantes et obtenir toutes les informations.",
+    "supprimerCompte": "Supprimer le compte",
+    "supprimerCompteDescription": "Si vous supprimez votre compte, vous ne pourrez plus obtenir des informations sur les offres d'emploi correspondantes.",
+    "supprimer": "Supprimer",
+    "mettreAJour": "Mettre à jour"
+  },
+
+  "jobPost": {
+    "pageName": "Publier une offre",
+    "pageTitle": "Offre",
+    "postInfo": "Informations sur le poste:",
+    "title": "Titre du poste",
+    "sector": "Secteur d'emploi",
+    "profession": "Profession",
+    "contractType": "Type de contrat",
+    "postNumber": "Nombre de poste",
+    "availability": "Disponibilité",
+    "salary": "Salaire",
+    "experienceYear": "Année d'expérience",
+    "level": "Niveau d'étude",
+    "location": "Localité",
+    "limitDate": "Date limite",
+    "skills": "Compétences de l'emploi",
+    "description": "Description du poste",
+    "save": "Enregistrer",
+    "selectSector": "Sélectionnez un secteur",
+    "selectProfession": "Sélectionnez une profession",
+    "selectContractType": "Sélectionnez un type de contrat",
+    "availablePosts": "Postes disponibles",
+    "selectAvailability": "Sélectionnez une disponibilité",
+    "selectSalary": "Sélectionnez un Salaire",
+    "requiredExperience": "Niveau d'expérience requis",
+    "selectLevel": "Sélectionnez un niveau d'étude",
+    "selectLocation": "Sélectionnez une localité",
+    "selectDate": "Sélectionner une date",
+    "typeSkill": "Tapez une compétence et appuyez sur Entrée..."
+  },
+
+
+  "candidateMenu": {
+    "dashboard": "Tableau de bord",
+    "myProfile": "Mon Profil",
+    "myCv": "Infos professionnelles",
+    "experiences": "Expériences",
+    "formations": "Formations",
+    "appliedJobs": "Mes Candidatures",
+    "offres": "Offres",
+    "settings": "Paramètres",
+    "logout": "Se déconnecter"
+  },
+
+  "defaultContent": {
+    "greeting": "Salut, Je suis",
+    "recentApplicationsTitle": "Mes recentes candidatures :",
+    "offerHeader": "Offre",
+    "applicationDateHeader": "Date de candidature",
+    "companyHeader": "Entreprise",
+    "unavailableLocation": "Lieu indisponible",
+    "noApplications": "Aucune candidatures disponible."
+  },
+
+  "myProfilePage": {
+    "title": "Mon Profil",
+    "firstnameLabel": "Prénom",
+    "lastnameLabel": "Nom",
+    "uploadImage": "Téléverser Image",
+    "phoneLabel": "Téléphone",
+    "birthDateLabel": "Date de naissance",
+    "nationalityLabel": "Nationalité",
+    "locationLabel": "Localité",
+    "addressLabel": "Adresse",
+    "civilityLabel": "Civilité",
+    "maritalStatusLabel": "Situation matriminiale",
+    "updateButton": "Modifier"
+  },
+
+  "profesionalRepeterForm": {
+    "professionLabel": "Profession",
+    "studyLevelLabel": "Niveau d'étude",
+    "salaryLabel": "Salaire",
+    "sectorLabel": "Secteur",
+    "availabilityLabel": "Disponibilitité",
+    "currentJobLabel": "Poste occupé actuellement",
+    "currentJobPlaceholder": "UI/UX Ingénieur",
+    "professionalGoalLabel": "Objectif Professionnel",
+    "professionalGoalPlaceholder": "Décrivez votre objectif professionnel....",
+    "updateButton": "Modifier"
+  },
+
+  "appliedJobPage": {
+    "title": "Offres postulés",
+    "offerHeader": "Offre",
+    "applicationDateHeader": "Date de candidature",
+    "companyHeader": "Entreprise",
+    "statusHeader": "Status",
+    "unavailableLocation": "Lieu indisponible",
+    "salaryLabel": "Salaire:",
+    "viewButton": "Vue",
+    "noApplications": "Aucune offre d'emploi disponible.",
+    "resultsDisplayed": "{{start}} résultats affichés sur {{total}} candidatures",
+    "noResults": "Aucun résultat"
+  },
+
+  "bookmarkPage": {
+    "title": "Offres:",
+    "jobOfferHeader": "Offre d'Emploi",
+    "deadlineHeader": "Date limite",
+    "companyHeader": "Entreprise",
+    "actionHeader": "Action",
+    "salaryLabel": "Salaire:",
+    "applyButton": "Postuler",
+    "noJobsAvailable": "Aucune offre d'emploi disponible.",
+    "resultsDisplayed": "{{start}} résultats affichés sur {{total}} emplois",
+    "noResults": "Aucun résultat"
+  }
+}

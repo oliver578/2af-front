@@ -1,0 +1,349 @@
+{
+  "welcome": "Welcome to our job portal!",
+  "saveJobs": "Save Jobs",
+  "languages": "Languages",
+  "french": "French",
+  "mainOffice": "Main Office",
+  "office1": "Office-01",
+  "office2": "Office-02",
+  "mainOfficeMobile": "Main Office (Mobile)",
+  "office1Mobile": "Office-01 (Mobile)",
+  "office2Mobile": "Office-02 (Mobile)",
+  "quebec": "Quebec, Canada",
+  "montreal": "Montreal, Canada",
+  "dakar": "Dakar, Senegal",
+  "address1": "1250 Boulevard Laurier, Suite 300, Quebec, QC G1V 2L2",
+  "address2": "600 Sherbrooke Street West, Suite 200, Montreal, QC H3A 1G1",
+  "address3": "15 Airport Avenue, Diomaye Faye Building, Nord Foire, Dakar",
+  "needHelp": "Need help? Contact us",
+  "uiux": "UI/UX",
+  "technology": "Technology",
+  "dreamsAndFight": "Be Confident in your Dreams & Fight to Achieve Them.",
+  "uiuxResources": "There are many resources in the field of UI/UX design.",
+  "currentTechnology": "Current technology to improve & develop your ideas.",
+  "recentArticles": "Articles",
+  "recent": "Recent",
+  "chooseYourDreamJob": "Choose the trending job of your dreams & build a bright future.",
+  "noArticlesAvailable": "No articles available.",
+  "apply": "Apply",
+
+  "helpDescription": "We are here to help you. Feel free to contact us with any questions or assistance.",
+  "note": "Note:",
+  "serviceAvailable": "Our services are available Monday to Friday, from 9 AM to 5 PM.",
+  
+  "header": {
+    "home": "Home",
+    "jobs": "Jobs",
+    "contact": "Contact",
+    "login": "Log In",
+    "register": "Register",
+    "myAccount": " My Account",
+    "myProfile": " My Profile",
+    "cV": " Curiculum Vitae",
+    "offers": " Offers",
+    "logOut": " logout"
+  },
+
+  "languageSwitcher": {
+    "languages": "Languages",
+    "french": "French",
+    "english": "English"
+  },
+
+  "banner2": {
+    "title": "Choose your optimal level for the career of your dreams.",
+    "description": "<span>2400</span> people search daily on this platform, <span>100</span> users have added job offers!",
+    "jobPlaceholder": "By Job",
+    "locationPlaceholder": "By Location",
+    "search": "Search",
+    "suggestedTags": "Suggested Tags:",
+    "loadingTags": "Loading tags...",
+    "noLocations": "No locations available",
+    "registeredUsers": "Registered Users!",
+    "jobOffersListed": "Job offers listed!"
+  },
+  
+  "counter2": {
+    "currentJobs": "Current Job Offers",
+    "companies": "Companies",
+    "candidates": "Candidates",
+    "newJobs": "New Job Offers"
+  },
+
+  "home2Category": {
+    "title": "Trending Job Offers",
+    "description": "The trending job of your dreams & ensure a bright future.",
+    "moreOffers": "More Offers "
+  },
+
+  "sectorBox": {
+    "Offers": "Offers "
+  },
+
+  "layout": {
+    "title": "Jobs 2AF"
+  },
+
+  "home2LatestJob": {
+    "title": "Latest Job Offers",
+    "description": "Choose the trending job of your dreams & ensure yourself a bright future.",
+    "moreOffers": "More Offers ",
+    "applyNow": "Apply now",
+    "urgent": "Urgent",
+    "salary": "Salary: ",
+    "deadline": "Deadline: "
+  },
+
+  "home2WorkProcess": {
+    "title": "Recruitment Process",
+    "description": "Choose your dream job & give your career a bright future.",
+    "step1Title": "Create an account",
+    "step1Description": "Create your account with confidence & security.",
+    "step2Title": "Create a CV",
+    "step2Description": "Create your CV with professionalism & make sure to highlight your skills.",
+    "step3Title": "Search for job offers",
+    "step3Description": "Find the best opportunities tailored to your skills.",
+    "step4Title": "Apply for offers",
+    "step4Description": "Apply for offers that match you with confidence."
+  },
+
+  "home2Feature": {
+    "title": "Are you looking for a dream job?",
+    "description": "More than 2400 candidates are available to join your company.",
+    "searchNow": "Search now"
+  },
+  
+"footer": {
+    "about": "About Us",
+    "contact": "Contact",
+    "termsOfUse": "Terms of Use",
+    "privacyPolicy": "Privacy Policy",
+    "candidateList": "Candidate List",
+    "forCandidates": "For Candidates",
+    "candidateRegistration": "Candidate Registration",
+    "browseCategories": "Browse Categories",
+    "browseJobs": "Browse Jobs",
+    "candidateDashboard": "Candidate Dashboard",
+    "forEmployers": "For Employers",
+    "employerRegistration": "Employer Registration",
+    "browseCandidates": "Browse Candidates",
+    "employerDashboard": "Employer Dashboard",
+    "download": "Download",
+    "phone": "Phone:",
+    "designBy": "Design By",
+    "followUs": "Follow Us:"
+  },
+  
+  "contactPage": {
+    "home": "Home",
+    "contact": "Contact",
+    "yourName": "Your Name*",
+    "email": "Email*",
+    "phone": "Phone*",
+    "companyName": "Company Name (Optional)",
+    "message": "Message"
+  },
+  
+  "jobListing1": {
+    "pageName": "Job Listings",
+    "pageTitle": "Jobs",
+    "search": "Search",
+    "searchPlaceholder": "Title or keywords",
+    "location": "Location",
+    "jobSectors": "Job Sectors",
+    "availability": "Availability",
+    "salary": "Salary",
+    "resetFilters": "Reset Filters",
+    "loadingJobs": "Loading jobs...",
+    "jobListCount": "List of 7 jobs out of {{totalItems}} - Page {{currentPage}} of {{totalPages, number}}",
+    "searchResultsFor": "Results for:",
+    "salaryLabel": "Salary:",
+    "limitDateLabel": "Deadline:",
+    "locationLabel": "Location:",
+    "applyNow": "Apply Now"
+  },
+
+  "companyDashboardMenu": {
+    "accueil": "Dashboard",
+    "monProfil": "My Profile",
+    "listeEmplois": "Job List",
+    "parametres": "Settings",
+    "deconnexion": "Logout"
+  },
+
+  "dashbordContent": {
+    "bonjour": "Hello,",
+    "editerProfil": "Edit your profile",
+    "candidatures": "Applications",
+    "offresEnCours": "Current jobs",
+    "offresEnAttente": "Pending jobs",
+    "offresCloturees": "Closed jobs",
+    "listeCandidatures": "List of applications",
+    "candidateLe": "Applied on:",
+    "experience": "Experience:",
+    "salaire": "Salary:",
+    "selectionner": "Select",
+    "rejeter": "Reject",
+    "aucuneCandidature": "No applications related to your offers."
+  },
+
+  "companyProfiles": {
+    "profil": "Profile",
+    "informationsEntreprise": "Company Information:",
+    "localisation": "Location*",
+    "selectionnerLocalisation": "Select a location",
+    "lienSiteWeb": "Website link",
+    "facebook": "Facebook",
+    "twitter": "Twitter",
+    "linkedin": "LinkedIn*",
+    "pinterest": "Pinterest",
+    "logoEntreprise": "Company Logo:",
+    "importerLogo": "Upload logo image",
+    "poidsMaxLogo": "Maximum file size: 2 MB",
+    "photoCouverture": "Company cover photo:",
+    "importerCouverture": "Upload cover image",
+    "poidsMaxCouverture": "Maximum file size: 5 MB",
+    "mettreAJour": "Update"
+  },
+
+  "companyJobList": {
+    "listeOffres": "List of Job Offers:",
+    "creerOffre": "Create a job offer",
+    "poste": "Position",
+    "candidatures": "Applications",
+    "correspondances": "Matches",
+    "selectionne": "Selected",
+    "consulte": "Viewed",
+    "nonConsulte": "Not Viewed",
+    "action": "Action",
+    "dateLimite": "Deadline:",
+    "publie": "Published",
+    "aucuneOffre": "No job offers available.",
+    "resultatsAffichage": "results shown out of",
+    "offresEmploi": "job offers",
+    "aucunResultat": "No results"
+  },
+
+  "companySettingArea": {
+    "parametreProfil": "Profile Settings",
+    "modifierMotDePasse": "Change your password",
+    "nouveauMotDePasse": "New password*",
+    "motDePasse": "Password",
+    "confirmerMotDePasse": "Confirm password*",
+    "modifier": "Modify",
+    "confidentialiteSecurite": "Privacy & Security",
+    "alertesEmploi": "Job alerts",
+    "visibiliteCV": "CV visibility",
+    "desactiverCompte": "Disable account",
+    "desactiverCompteDescription": "If you log back in, you will be able to see all matching job offers and get all the information.",
+    "supprimerCompte": "Delete account",
+    "supprimerCompteDescription": "If you delete your account, you will no longer be able to get information on matching job offers.",
+    "supprimer": "Delete",
+    "mettreAJour": "Update"
+  },
+
+  "jobPost": {
+    "pageName": "Post a job",
+    "pageTitle": "Offer",
+    "postInfo": "Job information:",
+    "title": "Job title",
+    "sector": "Job sector",
+    "profession": "Profession",
+    "contractType": "Contract type",
+    "postNumber": "Number of posts",
+    "availability": "Availability",
+    "salary": "Salary",
+    "experienceYear": "Year of experience",
+    "level": "Level of study",
+    "location": "Location",
+    "limitDate": "Deadline",
+    "skills": "Job skills",
+    "description": "Job description",
+    "save": "Save",
+    "selectSector": "Select a sector",
+    "selectProfession": "Select a profession",
+    "selectContractType": "Select a contract type",
+    "availablePosts": "Available posts",
+    "selectAvailability": "Select availability",
+    "selectSalary": "Select a salary",
+    "requiredExperience": "Required experience level",
+    "selectLevel": "Select a level of study",
+    "selectLocation": "Select a location",
+    "selectDate": "Select a date",
+    "typeSkill": "Type a skill and press Enter..."
+  },
+
+  "candidateMenu": {
+    "dashboard": "Dashboard",
+    "myProfile": "My Profile",
+    "myCv": "My CV",
+    "appliedJobs": "My Applications",
+    "offres": "Offers",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+
+  "defaultContent": {
+    "greeting": "Hello, I'm",
+    "recentApplicationsTitle": "My recent applications:",
+    "offerHeader": "Offer",
+    "applicationDateHeader": "Application Date",
+    "companyHeader": "Company",
+    "unavailableLocation": "Location unavailable",
+    "noApplications": "No applications available."
+  },
+
+  "myProfilePage": {
+    "title": "My Profile",
+    "firstnameLabel": "First Name",
+    "lastnameLabel": "Last Name",
+    "uploadImage": "Upload Image",
+    "phoneLabel": "Phone",
+    "birthDateLabel": "Date of Birth",
+    "nationalityLabel": "Nationality",
+    "locationLabel": "Location",
+    "addressLabel": "Address",
+    "civilityLabel": "Civility",
+    "maritalStatusLabel": "Marital Status",
+    "updateButton": "Update"
+  },
+
+  "profesionalRepeterForm": {
+    "professionLabel": "Profession",
+    "studyLevelLabel": "Study Level",
+    "salaryLabel": "Salary",
+    "availabilityLabel": "Availability",
+    "currentJobLabel": "Current Job Title",
+    "currentJobPlaceholder": "UI/UX Engineer",
+    "professionalGoalLabel": "Professional Goal",
+    "professionalGoalPlaceholder": "Describe your professional goal....",
+    "updateButton": "Update"
+  },
+
+  "appliedJobPage": {
+    "title": "Applied Jobs",
+    "offerHeader": "Offer",
+    "applicationDateHeader": "Application Date",
+    "companyHeader": "Company",
+    "statusHeader": "Status",
+    "unavailableLocation": "Location unavailable",
+    "salaryLabel": "Salary:",
+    "viewButton": "View",
+    "noApplications": "No job offers available.",
+    "resultsDisplayed": "{{start}} results displayed out of {{total}} applications",
+    "noResults": "No results"
+  },
+
+  "bookmarkPage": {
+    "title": "Offers:",
+    "jobOfferHeader": "Job Offer",
+    "deadlineHeader": "Deadline",
+    "companyHeader": "Company",
+    "actionHeader": "Action",
+    "salaryLabel": "Salary:",
+    "applyButton": "Apply",
+    "noJobsAvailable": "No job offers available.",
+    "resultsDisplayed": "{{start}} results displayed out of {{total}} jobs",
+    "noResults": "No results"
+  }
+}
